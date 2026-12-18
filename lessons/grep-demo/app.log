@@ -1,0 +1,15 @@
+2024-01-15 10:30:00 INFO Server starting on port 8080
+2024-01-15 10:30:01 DEBUG Loading configuration from config.yml
+2024-01-15 10:30:02 INFO Database connection established
+2024-01-15 10:30:05 WARN Slow query took 2300ms
+2024-01-15 10:30:07 INFO User alice logged in
+2024-01-15 10:30:09 ERROR Timeout calling payment service
+2024-01-15 10:30:12 DEBUG Cache hit ratio 0.82
+2024-01-15 10:30:15 INFO User bob logged in
+2024-01-15 10:30:18 ERROR Database connection lost
+2024-01-15 10:30:19 WARN Retrying database connection
+2024-01-15 10:30:21 INFO Database connection established
+2024-01-15 10:30:25 ERROR Request timeout on /api/orders
+2024-01-15 10:30:30 INFO User alice logged out
+2024-01-15 10:30:33 WARN Memory usage at 91%
+2024-01-15 10:30:40 INFO Shutdown requested
